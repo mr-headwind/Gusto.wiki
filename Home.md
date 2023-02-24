@@ -14,6 +14,7 @@ Output image files are stored in a directory specified by the user. There is a d
 ### **Screenshots**
 
 Main Screen
+
 ![Gusto Main Screen](https://github.com/mr-headwind/Gusto/blob/main/IMAGES/gusto_main.png)
 
 There is only one screen in Gusto.
